@@ -22,7 +22,9 @@ A Satisfactory mod: pay items to raise or lower the purity of any resource node 
 2. Put the contents of this repository in `Mods/GameFeatures/NodeUpgrade/` of the starter project.
 3. Generate the Visual Studio project files, build **Development Editor / Win64**, then package **NodeUpgrade** with Alpakit.
 
-Built against SML 3.12 and game version CL502094 (Satisfactory 1.2). Windows only. Multiplayer can be tested on one PC with two copies of the game, as described in the official modding docs (Testing Your Mods).
+Build with the SML 3.12.1 starter project (CL520140 headers) and Unreal Engine 5.6.1-css-87 or newer. The game update changed the native resource extractor layout, so existing binaries need to be rebuilt and repackaged. Windows only. Multiplayer can be tested on one PC with two copies of the game, as described in the official modding docs (Testing Your Mods).
+
+The rebuilt Windows client was tested on Satisfactory CL523335 with SML 3.12.1. In a separate build that included the dedicated-server changes from [#4](https://github.com/Machli3/NodeUpgrade/pull/4), the client joined a Windows server and successfully paid for two Limestone upgrades using a temporary Concrete-only cost table.
 
 | Folder | Contents |
 |---|---|
